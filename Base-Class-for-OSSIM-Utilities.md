@@ -1,0 +1,1 @@
+Notes for implementing a base class for utilities.
