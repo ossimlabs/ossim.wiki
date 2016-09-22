@@ -4,7 +4,7 @@ The command line format will  be:
 
 ```> ossim-cli <command> [<options>] <input_files> [<output_files>]```
 
-The ossim-cli `main` will interface to all utilities derived from [ossimTool](Base-Class-for-OSSIM-Utilities).
+The ossim-cli `main` will interface to all utilities derived from [ossimTool](Base-Class-for-OSSIM-Tools).
 
 It should use a factory registry scheme for managing available tools.
 
